@@ -28,4 +28,4 @@ FH FITNESS is a responsive gym website concept built for an introductory ICT pro
 
 ## Group Members
 1. Faizan Imtiaz (26F-3080)
-2. Hanan (26F-3082)
+2. Abdul Hanan (26F-3082)
